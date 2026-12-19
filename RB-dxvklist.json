@@ -1,12 +1,12 @@
 {
-  "ReleaseDate": "2026-08-31T23:20:39Z",
+  "ReleaseDate": "2026-12-19T19:04:12Z",
   "DxvkVersions": [
     {
-      "Name": "dxvk-3.1",
-      "Label": "Stable 3.1",
-      "Description": "Dxvk 3.1 without Async patches. For most graphics cards.",
-      "DownloadUrl": "https://github.com/doitsujin/dxvk/releases/download/v3.1/dxvk-3.1.tar.gz",
-      "Checksum": "d97ad3365e74a554188295d2f8aca8b42abc2937bf9351c5ac8771799b0ff5ac4ecf1493b61d784c4f05a7ca8ac71c712c9e372896a97b05e81f01edceb301f0"
+      "Name": "dxvk-3.2.1",
+      "Label": "Stable 3.2.1",
+      "Description": "Dxvk 3.2.1 without Async patches. For most graphics cards.",
+      "DownloadUrl": "https://github.com/doitsujin/dxvk/releases/download/v3.2.1/dxvk-3.2.1.tar.gz",
+      "Checksum": "b3c07363f8d38d1bef270b3a0b58769eb2ae544d987f6cc573a63f28375903939537e0204990a0a42df3bc5fc21bb5475c7e5ccedce6e9104d439ed5b8d7200e"
     },
     {
       "Name": "dxvk-3.0.2",
@@ -18,14 +18,21 @@
     {
       "Name": "dxvk-2.6.2",
       "Label": "Stable 2.6.2",
-      "Description": "Dxvk 2.6.2 without Async patches. Try this if 3.1 or 3.02 don\u0027t work.",
+      "Description": "Dxvk 2.6.2 without Async patches. Try this if 3.2 or 3.0.2 don\u0027t work.",
       "DownloadUrl": "https://github.com/doitsujin/dxvk/releases/download/v2.6.2/dxvk-2.6.2.tar.gz",
       "Checksum": "9f70ec8129c1fed10b43f7a49cff588d7aff5b147e4e9d8043de81ed3d77ee4819d69359e797b596c9dfee7b69f193ad36bd91a62184664872a2a0e85dad90c2"
     },
     {
+      "Name": "dxvk-gplasync-v3.2.1-1",
+      "Label": "Async 3.2.1",
+      "Description": "Dxvk 3.2.1 with GPLAsync patches. For most graphics cards.",
+      "DownloadUrl": "https://gitlab.com/Ph42oN/dxvk-gplasync/-/raw/main/releases/dxvk-gplasync-v3.2.1-1.tar.gz",
+      "Checksum": "2aa3e9939e447cb23d19c1fe3586b8a7b45001552ff73795208d6ba7cbed0501b55f91dc9e1662002a3c011cdec31818f36947b7769815c2244c099986784c0e"
+    },
+    {
       "Name": "dxvk-gplasync-v3.0-1",
       "Label": "Async 3.0",
-      "Description": "Dxvk 3.0 with GPLAsync patches. For most graphics cards.",
+      "Description": "Dxvk 3.2.1 with GPLAsync patches. For most graphics cards.",
       "DownloadUrl": "https://gitlab.com/Ph42oN/dxvk-gplasync/-/raw/main/releases/dxvk-gplasync-v3.0-1.tar.gz",
       "Checksum": "a4a458ba0835416e17c65736f10f741682e536e792535c7fb0291f2230585cd7a34c2330b96f5b36aebe1c9444337425f67613e6e573653d87505acb144ece43"
     },
@@ -51,6 +58,6 @@
       "Checksum": "afc856b859f1c36d919055e471ae1dd1900424ea42139ab8c1ae231fe9617234d1dfa53f6bf0e5d183575a224f2b8bc950f258108607f39cc419823d68f06ff2"
     }
   ],
-  "Latest": "dxvk-3.0.2",
+  "Latest": "dxvk-3.2.1",
   "Legacy": "dxvk-async-1.10.3"
 }

@@ -1,11 +1,11 @@
 {
-  "ReleaseDate": "2026-08-31T23:20:39Z",
+  "ReleaseDate": "2026-12-19T19:04:12Z",
   "WineVersions": [
     {
-      "Name": "unofficial-wine-xiv-staging-11.14",
-      "Label": "Unofficial 11.14",
-      "Description": "Rankyn\u0027s Unofficial Wine-XIV 11.14 (NTSync only)",
-      "DownloadUrl": "https://github.com/rankynbass/unofficial-wine-xiv-git/releases/download/v11.14/unofficial-wine-xiv-staging-{wineDistroId}-11.14.tar.xz",
+      "Name": "unofficial-wine-xiv-staging-11.23",
+      "Label": "Unofficial 11.23",
+      "Description": "Rankyn\u0027s Unofficial Wine-XIV 11.23 (NTSync only)",
+      "DownloadUrl": "https://github.com/rankynbass/unofficial-wine-xiv-git/releases/download/v11.23/unofficial-wine-xiv-staging-{wineDistroId}-11.23.tar.xz",
       "Checksums": [
         "skip"
       ],
@@ -13,10 +13,10 @@
       "IsProton": false
     },
     {
-      "Name": "unofficial-wine-xiv-staging-11.4",
-      "Label": "Unofficial 11.4",
-      "Description": "Rankyn\u0027s Unofficial Wine-XIV 11.4 (NTSync only)",
-      "DownloadUrl": "https://github.com/rankynbass/unofficial-wine-xiv-git/releases/download/v11.4/unofficial-wine-xiv-staging-{wineDistroId}-11.4.tar.xz",
+      "Name": "unofficial-wine-xiv-staging-11.19",
+      "Label": "Unofficial 11.19",
+      "Description": "Rankyn\u0027s Unofficial Wine-XIV 11.19 (NTSync only)",
+      "DownloadUrl": "https://github.com/rankynbass/unofficial-wine-xiv-git/releases/download/v11.19/unofficial-wine-xiv-staging-{wineDistroId}-11.19.tar.xz",
       "Checksums": [
         "skip"
       ],
@@ -131,6 +131,17 @@
   ],
   "ProtonVersions": [
     {
+      "Name": "GE-Proton11-19-x86_64",
+      "Label": "GE-Proton 11-19",
+      "Description": "GE-Proton 11-19 with NTSync, FSync, and ESync. Now compatible with Dalamud",
+      "DownloadUrl": "https://github.com/GloriousEggroll/proton-ge-custom/releases/download/GE-Proton11-19/GE-Proton11-19-x86_64.tar.gz",
+      "Checksums": [
+        "skip"
+      ],
+      "Lsteamclient": true,
+      "IsProton": true
+    },
+    {
       "Name": "GE-Proton11-6-x86_64",
       "Label": "GE-Proton 11-6",
       "Description": "GE-Proton 11-6 with NTSync, FSync, and ESync. Now compatible with Dalamud",
@@ -187,6 +198,6 @@
     }
   ],
   "UmuLauncherUrl": "https://github.com/Open-Wine-Components/umu-launcher/releases/download/1.4.4/umu-launcher-1.4.4-zipapp.tar",
-  "DefaultWine": "unofficial-wine-xiv-staging-10.10",
+  "DefaultWine": "unofficial-wine-xiv-staging-11.23",
   "DefaultProton": "XIV-Proton-10-final"
 }
